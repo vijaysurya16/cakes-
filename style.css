@@ -1,0 +1,26 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-image: url(rushi\ cake.jpg);
+    background-repeat: no-repeat;
+    background-size: 1100px 700px;
+}
+text1{
+    color: aqua;
+    font-size: 60px;
+    margin-top: 155px;
+    margin-left: 70px;
+}
+text2{
+    color: violet;
+    font-size: 60px;
+    margin-top: 155px;
+    margin-left: 70px;
+}
+button{
+    height: 220;
+    width: 110;
+    color: coral;
+}
